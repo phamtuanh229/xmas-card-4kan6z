@@ -141,7 +141,7 @@ noscript{position:fixed;inset:0;display:grid;place-items:center;color:#fff;paddi
 <script>
 (() => {
 'use strict';
-const DATA = {"Mèo": {"chk": {"iter": 150000, "salt": "wTba6/VoxT+pc1QM9O/kZw==", "nonce": "vsV1lqOWQvnWUMlY", "ct": "cxVhr3xY2WUt3ZbC", "tag": "Eqm8se4Sok00t3HfsTPwzcndhpriXV9Tt5sKOJVECzM="}, "msg": {"iter": 150000, "salt": "y5gu3Yvq1ZsFk3eIbYfG2g==", "nonce": "zicEAgHMu51sm30J", "ct": "1yu+z2WDItAAhKGctFaDu93YDqEY5b3YXuDyaSE+cXEJBrVr122XaxHn+Ck6ep5Qa0rTejXucR+a8NfALJfvwfWOioJkGWTwcMX+ddCwaV2TdvHuVhenNCn2mEIBQFbMvFXjP6T35Y6u86lGviPBDu3SKl/I3VDDKvEGqTulrbNhjo6h5AyVQr+eT4ZUOQeXtUMXUgJcdmxOUgUf/sDSqkh4UmcKrngF5Qzhs7H+DutmBe68YlHNnCtM+d5vyF2+lM54tJLJ", "tag": "hy4ut0nz0peneO1/rHdie4tkEDsiskGEDBejzjRVBNA="}}, "Ỉn": {"chk": {"iter": 150000, "salt": "4pF9PCNOQVZpWR35JMPtkA==", "nonce": "0rw8PWmwcmaTIf8F", "ct": "UIg9C9A70ysGZ3Y2", "tag": "DQlBFDfay2kQbGucSQU+1dnEk6iOSRWxhk3CvK2SSww="}, "msg": {"iter": 150000, "salt": "J9TQxt1Jb+iD/u/m5jncrQ==", "nonce": "5CLMy4giCUQL+nkd", "ct": "qkda0Z4cnSVu4sef3ZR0/A5nqc19sMPy5ZFyfrgytHLVL+nSrviMmMe8NVwyYtQSWeK2XDakaczBUF6TYG/w3bz0TV61PjzNACItz4Ov80L1PwKdwJV4az5TfxjHt60MJF7pyJgikMz7ZPOQVecb6CvtcqvlEV666GfolOZXc/6wFHsm5DVrXwmHPV/KVJy2ZeZVwNezFeBSizpaFYApXpW2U3hTuJtunpQv8Y8qxX+8PxG8Jia4IVFnl4K5s6wWWeR4W9Yg", "tag": "HDz/T2+RL/DRr7YJFin70gMsADmJNVYUUrOKQKI0HZw="}}};
+const DATA = {"Mèo": {"chk": {"iter": 150000, "salt": "dTa1RzYwdfoxbGsfKR4lHw==", "nonce": "8/Ym/WvdLgZUBv4K", "ct": "K8v+3xH0iY+Tp4CO", "tag": "OkTOM/LxVY68CBcG0y4EPhYKzcNr2hCuiZIVD0B6rAw="}, "msg": {"iter": 150000, "salt": "Wnb/TctWH976u1o6WvyHdw==", "nonce": "D6bGyY/GZORp3YJI", "ct": "2voQ2RxEJsALqaT3TXkNjujkd4tZAH91s/teXt6/36eLdhJvA/i0CHN24tIEkIjG7O9BI0VmwMj5VrhPJBRmZ75G+n8+7EnMSFNKpvdLJ9/3CT5gMg+vz35xpldQZotZsQNtAXDtb+3UpPorLqdLl755oi1I+Kfi6Lk0RYvYU5bFZsOirB/jh3IWHZy8bJ8gU+tIt3DFQFcWjtCZ9Nk6kz6lROUY/YaijT/1hWECL7wk0RowPzo3rHUwESxwZB1PSkQC8icJ", "tag": "0XQz9TsXKZYUbw85W4TSa9KNpKoIZEuy4uD6HxJ2FXI="}}, "Ỉn": {"chk": {"iter": 150000, "salt": "ZbImFE0ApDRVHSzrQH9CoA==", "nonce": "sBKVqglEDujBHLq0", "ct": "Fnq2eLDb9dywZ3TN", "tag": "gzXLE48wG6gV9gUbDdJKVcOyqI1/bAgfryohXqRYWy8="}, "msg": {"iter": 150000, "salt": "0Qq7d41uz2STpA90xKaENA==", "nonce": "VYri0JiWHuJPmpha", "ct": "VBXGmxrBpQHCn1gF3I2JiOdRmF0FfnoKktT47J/zzLjUdQNo7rKInyDaxSCDEjdRq8yi+myFi33NWIyidQ2Xl3rE0IQ7NVaFGvMteURA0bnSz/gzMQ/+7RoCI/16FhsVh03V8fMyJS+46k8nVUHsAnd94ZbEYka6XTP4eXX+mBflAcsrAcfUzh3212WW9iPImKYSB0FED3T4i40I+p6Iy8+Z5FFg3Z5hHDEmNRRdEdBRKLJ0/gDRIOQ7TecTM3nMEnsgSVaF", "tag": "dc1fpCYRBN6gfmZAH8vBB+l2A/Lo+P9OVFISaD5nkiE="}}};
 const $ = s => document.querySelector(s);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -518,7 +518,7 @@ function sfxKnock(){ if(!ac)return; const t=ac.currentTime+.02; [0,.24,.48].forE
 function sfxChime(){ if(!ac)return; const t=ac.currentTime+.02; ['C5','E5','G5','C6'].forEach((n,i)=>bell(freq(n),t+i*.11,.5,.16)); }
 function sfxOops(){ if(!ac)return; const t=ac.currentTime+.02; bell(freq('E3'),t,.4,.22); bell(freq('C3'),t+.16,.6,.22); }
 
-// Piano tự gõ, giai điệu gần giống "All I Want for Christmas Is You" (gõ theo trí nhớ, có thể lệch vài nốt)
+// Piano tự gõ "All I Want for Christmas Is You" theo bảng chữ nốt (nhịp tự đặt)
 function piano(f,t,dur,vol){
   const end=t+Math.max(dur*1.2,.9), g=ac.createGain();
   g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(vol,t+.006); g.gain.exponentialRampToValueAtTime(vol*.35,t+.35); g.gain.exponentialRampToValueAtTime(.0001,end);
@@ -528,19 +528,26 @@ function piano(f,t,dur,vol){
 function buildSong(){
   const ev=[]; let t=0; const sp=.4;
   const add=(n,b,v)=>{ if(n!=='R') ev.push({t,f:freq(n),d:b*sp,v:v||.2}); t+=b*sp; };
-  const M=[ // giai điệu, tông Sol trưởng, mỗi ô nhịp = 4 phách
-    ['R',1],['D5',.5],['B4',.5],['G4',.5],['B4',.5],['D5',1],['D5',.5],['E5',.5],['D5',2],['R',1],
-    ['D5',.5],['B4',.5],['G4',.5],['B4',.5],['E5',1],['D5',.5],['C5',.5],['B4',2],['R',1],
-    ['B4',.5],['B4',.5],['A4',.5],['B4',.5],['D5',1.5],['B4',.5],['A4',1],['G4',3],
-    ['G4',.5],['A4',.5],['B4',.5],['D5',.5],['E5',1.5],['D5',.5],['B4',1],['G5',1],['E5',1],['D5',4]
+  const M=[ // tông Sol trưởng; nốt theo bảng chữ nốt của bài, nhịp tự đặt
+    // Verse: I don't want a lot for Christmas...
+    ['G4',.5],['B4',.5],['D5',1],['F#5',.5],['G5',.5],['F#5',1.5],['E5',.5],['D5',3],
+    ['A5',1],['G5',.5],['G5',.5],['F#5',.5],['G5',.5],['F#5',1],['D5',2],['D5',.5],['C5',.5],['R',1],
+    ['E5',1],['G5',1],['A5',.5],['B5',.5],['A5',1],['G5',1],['E5',3],
+    ['C5',1],['D#5',.5],['G5',.5],['A5',.5],['Bb5',.5],['A5',1],['F5',1],['D#5',3],
+    // Chorus: I just want you for my own...
+    ['G5',1],['A5',1],['F#5',1],['G5',.5],['E5',.5],['F#5',1],['D#5',3],
+    ['G5',1],['A5',1],['F#5',1],['G5',.5],['E5',.5],['F#5',1],['D#5',3],
+    ['D5',1],['E5',1],['G5',1],['D6',1],['C6',4],
+    ['B5',.5],['A5',.5],['G5',.5],['E5',.5],['D#5',1],['A5',1.5],['B5',.5],['G5',3],
+    ['B5',2],['D6',.5],['B5',.5],['A5',1]
   ];
   M.forEach(([n,b])=>add(n,b));
   const len=t;
-  // tay trái: rải hợp âm G - Em - C - D, mỗi hợp âm 4 phách
-  const ch=[['G2','D3','B3'],['E2','B2','G3'],['C3','G3','E4'],['D3','A3','F#3'],['G2','D3','B3'],['E2','B2','G3'],['C3','G3','E4'],['D3','A3','F#3']];
+  const V={G:['G2','D3','B3'],Em:['E2','B2','G3'],C:['C3','G3','E4'],D:['D3','A3','F#3']};
+  const ch=['G','G','Em','D','C','G','C','D','G','Em','C','D','G','Em','C','D','G'];
   const bars=Math.round(len/(4*sp));
-  for(let i=0;i<bars;i++){ const c=ch[i%ch.length], b0=i*4*sp;
-    [0,1,2,3,4,5,6,7].forEach(k=>{ const n=[c[0],c[1],c[2],c[1]][k%4]; ev.push({t:b0+k*sp/2*1,f:freq(n),d:.6,v:k%4===0?.14:.08}); });
+  for(let i=0;i<bars;i++){ const c=V[ch[i%ch.length]], b0=i*4*sp;
+    for(let k=0;k<8;k++){ const n=[c[0],c[1],c[2],c[1]][k%4]; ev.push({t:b0+k*sp/2,f:freq(n),d:.6,v:k%4===0?.14:.08}); }
   }
   t=len+sp*2;
   ev.sort((a,b)=>a.t-b.t);
