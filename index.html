@@ -138,7 +138,7 @@ noscript{position:fixed;inset:0;display:grid;place-items:center;color:#fff;paddi
 <script>
 (() => {
 'use strict';
-const DATA = {"Mèo": {"chk": {"iter": 150000, "salt": "ckb64I8qiRXeMwB/VzYeVw==", "nonce": "FnuHgMHNNhiDA3Nn", "ct": "H+E2fX1h1+uk1a3Q", "tag": "60RYn08E0+wNpvZEAvWBLhqPFL+cgwXisT7aTqDH/II="}, "msg": {"iter": 150000, "salt": "Rcx7BDxAm3hW+YK1ER8IhA==", "nonce": "V4m5hkvhW2hqJv2t", "ct": "XPFfjMwggk8ipIqJ13j49iziUGQidnXZO7D01XpBIPxy8w9QrJtMuKzMdriGDi2YLOw/pcfkmaP6pr1VFqjcGzIjB4SkY4mJqdLh30ElYD2dICS1vALPnxu6V2UgJm4BtRPeq9IUYyaEPLHQgg42/qVF/NlpdsDo4zDb+iJsNo92LrxZKFN66hITnHS9Hcq4FW5XMVBFxZaLYWzRWqcuXwniqQcNs66QT4pl7KwjU/rkVdcqQy4Gi+DFmGL5Zlg3OVI7Kx/f", "tag": "QSisspeN64+d9x2ei8vwEoIWjclkERbLddFuS07ZTJ4="}}, "Ỉn": {"chk": {"iter": 150000, "salt": "DXBDWxN/WpQFP4SqyHn5eA==", "nonce": "0ldVfIT2sfT/w2ZX", "ct": "cKKDRctEMUv4lkI8", "tag": "feT3P2h7k2tm0xtsDHv64Nb1XRZLb4VgFuJqNWV8MRo="}, "msg": {"iter": 150000, "salt": "gmZo/u5W039juM8AZNDwsw==", "nonce": "/ZdZtWcXAFKTY8oE", "ct": "PtT4rPVobQZXJ0u1vss0g2II6YbkZHXEh/gRUG/ZKc4z2I8Ubft7ss7hS0OayCZpGMj1qS42fIgDMso4AQFtAXHd1K5t5RytFoV/n6YWvADv/hJZLU0jsXyNRuHtN58QxORg0nsU4EYPiceQ4OL1hFiDVXmzRY19yHZrbELNpthGSHf8y+sCElCyZqp9gqD2T8mYaw1Ci0ZwdSliQDuJcbCyMBybXtadzW4UKy2Eoe9/NRvnD9nYbAXE2dCMstOxb4L0T3b1", "tag": "j8x5Q2TV///6oyz3AKYdLjEElVQhNnbbWs/qxHG5MSM="}}};
+const DATA = {"Mèo": {"chk": {"iter": 150000, "salt": "S455/LQu6npG1THmGIW0SQ==", "nonce": "XQAvD7ZDIZAG+I76", "ct": "Qj2QQF3LLW05PpTV", "tag": "FYubTKaiIynwqE9Wnt3eq4W3+B1HwI8XRqekfVmunBc="}, "msg": {"iter": 150000, "salt": "nloaEM8P+06usCRwRabVzQ==", "nonce": "6zLnMSlwChe2rD8T", "ct": "KK63IgCoUumVcmCTl/16dWJsxzBUv4JQQI/e3t1ZwK5ANWZ4mqSK5swlWYgliDcnAnGIzTUUr7XhgS9Tk38psIHlNVGIPg94OkS4IGhH4gBiGfKiO7UssLISfEHRGdwrlsAnbW6XiyNMqnXY+ZFoUyVk4nsm8gkbBH22icO8zEx78SAgwl5tC+7L+CfMZRYATxDkgolQwYwXUO9DE1RQTah3tFYuLv7O4S7bYh9gOcyuxFI9rWB7W7/WBX785DzS2GlpCPlA", "tag": "/8GksJKBqmA1xTq1T6u3CwKp22BdiAfSUbzDWzSD3Es="}}, "Ỉn": {"chk": {"iter": 150000, "salt": "8AlcUAjmIlJx4lau23wg4w==", "nonce": "TdbQ7fsUAoQrYrnP", "ct": "JXUEkruWdzZ9Gsvm", "tag": "tlrILA8dyxsYHkD2pjbD0sVPU7wGA75bej1n/W5Tn8U="}, "msg": {"iter": 150000, "salt": "kg4tz0To6OLFo3cdUIaLCQ==", "nonce": "3fTMKFJ+ZhYj27w2", "ct": "YRHOf8WKhTR60ay08zRqWu5K0gEG0lMb5fouTUqSuxOK53IICghK/vY107aiiHOQH8JOd+mh9OZt6TZExPymKyuypNt2nnXNPY3joCk7IC9MyRC16KzRv+sMDKBiCKS7cxOnTL3SH/zSBv770j6mix0/0TMaNpusKDfCmaF3a8bJNPJQAZf25CBQMD41m42sGw4R+BR85h14QoA1AHHJLsRRJWJCD1sIiJVPfY3b0sjUHbDNnJUXycIXwb8FmO3cHT2vDajd", "tag": "eR9mSdhuNdYR+jRxFgf5QjXIIYkskYrDxUBeB6f0AxE="}}};
 const $ = s => document.querySelector(s);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -584,8 +584,8 @@ async function openBox(box,answer){
   }
   return JSON.parse(new TextDecoder().decode(out));
 }
-// Giữ nguyên dấu + emoji; chỉ bỏ ký tự biến thể emoji (FE0F), gộp khoảng trắng, không phân biệt hoa thường
-const canonName=s=>s.normalize('NFC').replace(/️/g,'').replace(/\s+/g,' ').trim().toLowerCase();
+// Giữ nguyên dấu, emoji và chữ hoa/thường; chỉ bỏ ký tự biến thể emoji (FE0F) và khoảng trắng thừa
+const canonName=s=>s.normalize('NFC').replace(/️/g,'').replace(/\s+/g,' ').trim();
 
 /* ============ trò chơi ============ */
 const S={step:-1,who:null,date:null,msg:null,busy:true};
