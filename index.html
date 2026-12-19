@@ -141,7 +141,7 @@ noscript{position:fixed;inset:0;display:grid;place-items:center;color:#fff;paddi
 <script>
 (() => {
 'use strict';
-const DATA = {"Mèo": {"chk": {"iter": 150000, "salt": "P9/tKb3FMqHwuVlXWCFuwQ==", "nonce": "6OOnVDsUKMzcg4Db", "ct": "3sqNzhBPpM4fl/TL", "tag": "T54xwaDMnVZFWvzx9JDQ5tmtjDMq9VTnDCVSWn6OJJI="}, "msg": {"iter": 150000, "salt": "p/vsidgmyhMK77oPEzlaJQ==", "nonce": "Kv4Un4rZ/HFr85zf", "ct": "E7grfHOQfcqfcCGMIsOL4Hbr38nbQJ/Q+GeRm6gyf37GW+/LZzldOPdumAJpW/7zhkl4TMQzZbj8S4iijwV2buvuhv1Eugm3SYOhd2833bSUSDniHrEXYYq8ZE6B/bsWSW4UK8kukY68rlaF2NBDQWjlfUbze54YXEsSQkBGmLdh9iaM2tsuC11iQ6/PgY7+ksxRfpIlKR39k5bN3jZxnVaCpEqUL2V5N8orbdZES7y7wslvt3nifJ3WJ4lNXiT+R+xBIiMl", "tag": "x4MAq/Ogv+0wh/bcLr2RhWizjEhGFiywrslxy+9UyN0="}}, "Ỉn": {"chk": {"iter": 150000, "salt": "UGJiJNRvmU9cOJo2HJjWeA==", "nonce": "+FNWQIAyMHYJaZSF", "ct": "Gw1f4L9jGdrzmT9m", "tag": "46af5Q3GWcqsllrDAInvMt/cDCqEulJUtMzrTNjc4zU="}, "msg": {"iter": 150000, "salt": "7DnJgLs2Vt6bWsxCn0qNbw==", "nonce": "aDyAhHbdQQL1QkY9", "ct": "NmPbuCzWqMHdfH0zMmlhyZcWtqyU5VpyCsFR26u/A/f8F5vbwyzuIdGMfupXZ9zLnEnK/+LwXz3HOPaanm5LQtoFIq0Ixx3tGG1RJ8AE+unOpN2cBLXhxNLiPggjllX5/HLxS5ZwkjCVB7YT0AvHkuM/ZbKGcTYZYLYC6qSMMEb7jVxZdmhh3EA0bui2iEyLxPZnpuz6X+fd+EKWrlzn5Srh9OLAdrU5rM7X9rUHpG+hZPWq9O6lDdyDbm5F0aUbhcEYGe1z", "tag": "hLZULeTxPmWZN7D+vOxcfVRF1Dib0DKDuU2G8QPHFLc="}}};
+const DATA = {"Mèo": {"chk": {"iter": 150000, "salt": "wTba6/VoxT+pc1QM9O/kZw==", "nonce": "vsV1lqOWQvnWUMlY", "ct": "cxVhr3xY2WUt3ZbC", "tag": "Eqm8se4Sok00t3HfsTPwzcndhpriXV9Tt5sKOJVECzM="}, "msg": {"iter": 150000, "salt": "y5gu3Yvq1ZsFk3eIbYfG2g==", "nonce": "zicEAgHMu51sm30J", "ct": "1yu+z2WDItAAhKGctFaDu93YDqEY5b3YXuDyaSE+cXEJBrVr122XaxHn+Ck6ep5Qa0rTejXucR+a8NfALJfvwfWOioJkGWTwcMX+ddCwaV2TdvHuVhenNCn2mEIBQFbMvFXjP6T35Y6u86lGviPBDu3SKl/I3VDDKvEGqTulrbNhjo6h5AyVQr+eT4ZUOQeXtUMXUgJcdmxOUgUf/sDSqkh4UmcKrngF5Qzhs7H+DutmBe68YlHNnCtM+d5vyF2+lM54tJLJ", "tag": "hy4ut0nz0peneO1/rHdie4tkEDsiskGEDBejzjRVBNA="}}, "Ỉn": {"chk": {"iter": 150000, "salt": "4pF9PCNOQVZpWR35JMPtkA==", "nonce": "0rw8PWmwcmaTIf8F", "ct": "UIg9C9A70ysGZ3Y2", "tag": "DQlBFDfay2kQbGucSQU+1dnEk6iOSRWxhk3CvK2SSww="}, "msg": {"iter": 150000, "salt": "J9TQxt1Jb+iD/u/m5jncrQ==", "nonce": "5CLMy4giCUQL+nkd", "ct": "qkda0Z4cnSVu4sef3ZR0/A5nqc19sMPy5ZFyfrgytHLVL+nSrviMmMe8NVwyYtQSWeK2XDakaczBUF6TYG/w3bz0TV61PjzNACItz4Ov80L1PwKdwJV4az5TfxjHt60MJF7pyJgikMz7ZPOQVecb6CvtcqvlEV666GfolOZXc/6wFHsm5DVrXwmHPV/KVJy2ZeZVwNezFeBSizpaFYApXpW2U3hTuJtunpQv8Y8qxX+8PxG8Jia4IVFnl4K5s6wWWeR4W9Yg", "tag": "HDz/T2+RL/DRr7YJFin70gMsADmJNVYUUrOKQKI0HZw="}}};
 const $ = s => document.querySelector(s);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -677,7 +677,7 @@ function round2(){
   <p class="q">Em lưu tên bác trong danh bạ điện thoại là gì?</p>
   <form id="f" autocomplete="off" novalidate>
     <input class="txt" id="nm" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ tên trong danh bạ" aria-label="Tên trong danh bạ">
-    <div class="note">Gõ đúng cả dấu và emoji nha bác</div>
+    <div class="note">Gõ đúng cả dấu và chữ hoa nha bác</div>
     <button class="btn" type="submit" id="go">Mở cửa</button><div class="err" id="err" aria-live="polite"></div></form>`);
   const nm=$('#nm'),err=$('#err'),f=$('#f');
   setTimeout(()=>nm.focus(),520);
